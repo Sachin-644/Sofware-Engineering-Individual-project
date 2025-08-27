@@ -37,8 +37,10 @@ Credit  Upi  Cash
 
 ## How to build & run tests
 ```bash
-mvn -q -v           # verify Maven works
-mvn -q test         # run unit tests
+mvn -q -v            # verify Maven works
+mvn clean compile    # compile code
+mvn checkstyle:check # Checkstyle:check
+mvn -q test          # run unit tests
 ```
 
 ## Coding Standards
